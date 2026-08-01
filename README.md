@@ -1,166 +1,44 @@
-# Hi, I'm Edward Y. Cole
+# Edward Y. Cole
 
-### Software Engineer | Full-Stack Developer | React Developer | IoT Enthusiast
+**Full-Stack Developer · TypeScript · React · Node.js · Laravel**
 
-Building scalable web applications, modern user interfaces, and IoT solutions that solve real-world challenges.
-
----
-
-# 👨‍💻 About Me
-
-I'm a Software Engineering student at the **University of Lay Adventists of Kigali (UNILAK)** with a passion for building secure, scalable, and user-centered software.
-
-I specialize in full-stack web development using modern technologies to create reliable and efficient applications. I enjoy solving complex problems, learning new technologies, and turning innovative ideas into practical software solutions.
+Building production-ready web applications with modern tooling, clean architecture, and real-world deployment experience.
 
 ---
 
-# Tech Stack
+## Tech Stack
 
-## Programming Languages
-
-* Java
-* JavaScript (ES6+)
-* TypeScript
-* HTML5
-* CSS3
-* SQL
-
-## Frontend Development
-
-* React.js
-* Tailwind CSS
-* React Router
-* Vite
-* Responsive Web Design
-
-## Backend Development
-
-* Node.js
-* Express.js
-* RESTful APIs
-* JWT Authentication
-* Middleware
-* File Uploads
-
-## Databases
-
-* MongoDB
-* MySQL
-* Firebase Realtime Database
-
-## IoT Development
-
-* ESP32
-* ESP8266 (NodeMCU)
-* Firebase
-* DHT22 Sensor
-* Ultrasonic Sensor
-
-## Development Tools
-
-* Git
-* GitHub
-* Visual Studio Code
-* Visual Studio
-* Postman
-* npm
-* Figma
+**Languages:** TypeScript · JavaScript · PHP · Java · SQL  
+**Frontend:** React 18 · Vite · Tailwind CSS · shadcn/ui  
+**Backend:** Node.js · Express.js · Laravel 12  
+**Databases:** PostgreSQL · MySQL · SQLite · Supabase  
+**ORM / Query:** Prisma · Eloquent  
+**Auth:** JWT · OAuth · OTP  
+**AI:** Google Gemini API  
+**DevOps:** Docker · GitHub Actions · Render · Vercel · Nginx  
+**Tools:** Git · Postman · Figma · VS Code
 
 ---
 
-#  Featured Projects
+## Featured Projects
 
-##  EdCo Shop
+### [N_COLE Interpress](https://github.com/Edward2033/ncole_enterprise)
+AI-powered multi-vendor e-commerce marketplace built for Rwanda.  
+React + TypeScript · Node.js · Express · Prisma · PostgreSQL · Gemini AI · Docker · CI/CD  
+**Live:** https://ncole-enterprise.vercel.app
 
-A modern full-stack e-commerce platform featuring:
+### [Colevora RIMS](https://github.com/Edward2033/colevora-rims)
+Restaurant Inventory & Management System.  
+Laravel 12 · MySQL · Blade · Docker
 
-* User Authentication
-* Product Management
-* Shopping Cart
-* Secure Checkout
-* Responsive Design
-* Admin Dashboard
-* RESTful APIs
-
-**Technology:** React • TypeScript • Tailwind CSS • Node.js • Express.js • MongoDB
-
----
-
-## EternaRest Memorial System
-
-A digital memorial and cemetery management platform featuring:
-
-* Digital Memorial Pages
-* Grave Booking
-* Family Management
-* Public Memorial Portal
-* Secure Admin Dashboard
-* Role-Based Authentication
-
-**Technology:** React • Tailwind CSS • Node.js • Express.js • MongoDB
+### [LUS4G Choir System](https://github.com/Edward2033/LUS4Gmms)
+Choir notification, attendance tracking, and feedback management system.  
+Node.js · Express · SQLite · HTML/CSS/JS
 
 ---
 
-##  Auto Electrical Maintenance Website
+## Contact
 
-A business management website that includes:
-
-* Online Service Booking
-* Spare Parts Management
-* Customer Contact System
-* Responsive User Interface
-* Administrative Dashboard
-
----
-
-## IoT Smart Monitoring Systems
-
-Developing smart monitoring and automation systems using ESP32, ESP8266, Firebase, and environmental sensors for real-time data collection.
-
----
-
-# Currently Learning
-
-* Next.js
-* Docker
-* Cloud Computing
-* DevOps
-* Software Architecture
-* System Design
-* API Security
-* Performance Optimization
-
----
-
-# Career Interests
-
-* Full-Stack Software Development
-* Software Engineering
-* Artificial Intelligence
-* Cloud Computing
-* Internet of Things (IoT)
-* Enterprise Software
-* Cybersecurity
-* E-Commerce Systems
-* Transportation & Logistics Technologies
-
----
-
-# Contact
-
-* **Email:** edwardcole203@gmail.com
-* **WhatsApp:** +250 794 890 144
-
----
-
-# Development Philosophy
-
-> *"Great software is built through continuous learning, thoughtful design, clean code, and a commitment to solving real-world problems."*
-
----
-
-## Thank You
-
-Thank you for visiting my GitHub profile. Feel free to explore my repositories, follow my work, and collaborate on projects that create meaningful impact through technology.
-
-**Happy Coding! 🚀**
+**Email:** edwardcole203@gmail.com  
+**Company:** [Young Devs Ltd](https://youngdevsofficial.com)  
+**WhatsApp:** +250 794 890 144
